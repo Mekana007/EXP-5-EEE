@@ -148,17 +148,45 @@ No-load voltage VNL = 6.23 V
 
 ΔVo – change in output voltage; ΔVin – change in input voltage; VNL – no-load output voltage; VFL – full-load output voltage; Vz – Zener voltage; Iz – Zener current; IL – load current.
 
+## CALCULATIONS
+
+### A. Line Regulation
+
+Considering the regulated region from 8 V to 20 V:
+
+ΔVin = 20 − 8 = 12 V
+
+ΔVo = 6.24 − 6.17 = 0.07 V
+
+Percentage line regulation = (0.07 / 12) × 100
+
+**Line regulation = 0.583%**
+
+### B. Load Regulation
+
+Considering 1 kΩ as the full-load resistance within the regulated region:
+
+VNL = 6.23 V
+
+VFL = 6.19 V
+
+Percentage load regulation = [(6.23 − 6.19) / 6.19] × 100
+
+**Load regulation = 0.646%**
+
 ## MODEL GRAPH
 
-### A. Line regulation (Vin vs Vo)
+### A. Line Regulation (Vin vs Vo)
 
-*[ Paste / draw the line regulation graph here ]*
+![Line Regulation Graph](line_regulation_graph.png)
 
-**Figure 5:** Line regulation characteristics
+**Figure 5:** Line regulation characteristics.
 
-### B. Load regulation (RL vs Vo)
+### B. Load Regulation (RL vs Vo)
 
-*[ Paste / draw the load regulation graph here ]*
+![Load Regulation Graph](load_regulation_graph.png)
+
+**Figure 6:** Load regulation characteristics.
 
 **Figure 6:** Load regulation characteristics
 
