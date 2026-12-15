@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Mekana A | **Reg. No.:** | 26019644 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 15/12/2026 | **Batch / Section:** | ODD JR 26-27 |
 
 ---
 
@@ -59,61 +59,86 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ## CIRCUIT DIAGRAM
 
-### A. Line regulation
+### A. Line Regulation
 
-*[ Insert the line regulation circuit diagram here ]*
+![Line Regulation Circuit](line_simulation.png)
 
-**Figure 1:** Zener voltage regulator – line regulation
+**Figure 1:** Zener voltage regulator – line regulation.
 
-### B. Load regulation
+### B. Load Regulation
 
-*[ Insert the load regulation circuit diagram here ]*
+![Load Regulation Circuit](load_reg_sim.png)
 
-**Figure 2:** Zener voltage regulator – load regulation
+**Figure 2:** Zener voltage regulator – load regulation.
 
 ## SIMULATION USING PROTEUS
 
-Build the Zener regulator circuit in Proteus using the 1N4735A, the series resistor and the load. Vary the input voltage (line regulation) and the load resistance (load regulation), and paste screenshots showing the meter readings.
+### A. Line Regulation
 
-### A. Line regulation – simulation
+![Line Regulation Simulation](line_simulation.png)
 
-*[ Paste the Proteus line regulation simulation screenshot here ]*
+**Figure 3:** Proteus simulation – line regulation.
 
-**Figure 3:** Proteus simulation – line regulation
+- Input voltage = 15 V
+- Series resistance = 1 kΩ
+- Load resistance = 10 kΩ
+- Output voltage = 6.23 V
 
-### B. Load regulation – simulation
+### B. Load Regulation
 
-*[ Paste the Proteus load regulation simulation screenshot here ]*
+![Load Regulation Simulation](load_reg_sim.png)
 
-**Figure 4:** Proteus simulation – load regulation
+**Figure 4:** Proteus simulation – load regulation.
+
+- Input voltage = 15 V
+- Series resistance = 1 kΩ
+- Load resistance = 2.2 kΩ
+- Output voltage = 6.22 V
+
+### C. No-Load Voltage
+
+![No Load Voltage](no_load.png)
+
+**No-load output voltage (VNL) = 6.23 V**
 
 ## TABULATION
 
-### A. Line regulation (RL = ________ Ω, constant)
+### A. Line Regulation
+
+Constant load resistance RL = 10 kΩ
+
+Series resistance Rs = 1 kΩ
 
 | S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+|---|---:|---:|
+| 1 | 2 | 1.82 |
+| 2 | 4 | 3.64 |
+| 3 | 6 | 5.45 |
+| 4 | 8 | 6.17 |
+| 5 | 10 | 6.20 |
+| 6 | 12 | 6.21 |
+| 7 | 15 | 6.23 |
+| 8 | 20 | 6.24 |
 
-### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
+### B. Load Regulation
+
+Constant input voltage Vin = 15 V
+
+Series resistance Rs = 1 kΩ
+
+No-load voltage VNL = 6.23 V
 
 | S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+|---|---:|---:|
+| 1 | 100 | 1.36 |
+| 2 | 220 | 2.70 |
+| 3 | 470 | 4.80 |
+| 4 | 1000 | 6.19 |
+| 5 | 2200 | 6.22 |
+| 6 | 4700 | 6.22 |
+| 7 | 10000 | 6.23 |
+| 8 | 20000 | 6.23 |
+
 
 ## FORMULAE
 
